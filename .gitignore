@@ -1,0 +1,21 @@
+# Gradle / Android Studio
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+*.iml
+.idea/
+.cxx/
+
+# 本机配置与签名材料（不要提交）
+local.properties
+keystore/
+*.jks
+*.keystore
+
+# 产物
+*.apk
+*.aab
+*.ap_
+*.dex
